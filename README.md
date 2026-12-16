@@ -1,6 +1,6 @@
 # vasp-band-engine
 
-[English](#english) | [中文](#中文)
+[English](#english) | [中文](#chinese)
 
 ---
 
@@ -17,7 +17,7 @@ A zero-dependency Python engine for automated VASP electronic structure workflow
 
 ### Quick Start
 
-```bash
+bash
 # 1. Run unit test suite
 python3 -m unittest discover -s tests -v
 
@@ -28,6 +28,8 @@ python3 band_engine.py extract -p examples/MoS2_2D/POSCAR -e examples/MoS2_2D/EI
 python3 band_engine.py kpath -p examples/MoS2_2D/POSCAR -o KPOINTS_band
 
 ---
+
+<a id="chinese"></a>
 
 ## 中文
 
@@ -42,7 +44,7 @@ python3 band_engine.py kpath -p examples/MoS2_2D/POSCAR -o KPOINTS_band
 
 ### 快速上手
 
-```bash
+bash
 # 1. 运行标准库单元测试套件
 python3 -m unittest discover -s tests -v
 
@@ -51,3 +53,5 @@ python3 band_engine.py extract -p examples/MoS2_2D/POSCAR -e examples/MoS2_2D/EI
 
 # 3. 根据 POSCAR 晶格对称性自动生成高对称路径 KPOINTS
 python3 band_engine.py kpath -p examples/MoS2_2D/POSCAR -o KPOINTS_band
+
+```
