@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+band_features.json
+band_features.csv
+*.log

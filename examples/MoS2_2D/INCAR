@@ -1,0 +1,5 @@
+SYSTEM = MoS2_monolayer_demo
+ENCUT = 500
+ISPIN = 1
+IVDW = 11
+EDIFF = 1E-6
